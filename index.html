@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522">
+  <title>MOONRISE — Curated Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A LITTLE JOY, DELIVERED TO YOUR DOOR <span>✦</span> FREE DELIVERY OVER ₹2,000</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Moonrise home"><span class="brand-mark">✳</span> MOONRISE<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation"><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#footer">Contact</a></nav>
+    <a class="cart-pill" href="#cart" aria-label="View shopping cart">Bag <span id="header-count">0</span> <span class="bag-icon">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="story">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE GOOD FINDS EDITION — NO. 01</p>
+        <h1>Find your<br><em>everyday</em> magic.</h1>
+        <p class="hero-text">Thoughtful little things. Big main-character energy. Meet the pieces that make ordinary days feel a little more special.</p>
+        <a class="button button-light" href="#shop">Explore the collection <span>↘</span></a>
+        <div class="hero-note"><span>✳</span> CURATED WITH A LITTLE EXTRA LOVE</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative illustration of a gift box">
+        <div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="gift"><div class="gift-lid"></div><div class="gift-box"></div><div class="gift-ribbon"></div><div class="gift-bow">∞</div></div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✳</div><div class="spark spark-c">✧</div>
+        <div class="art-caption">A GOOD DAY<br>STARTS HERE.</div>
+      </div>
+      <div class="hero-bottom"><span>01 / THE COLLECTION</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow dark-eyebrow">THE MOONRISE MARKET</p><h2>Little things.<br><em>Lovely</em> details.</h2></div>
+        <p class="section-intro">A handpicked collection for your desk, your downtime and everything in between.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filter-list" id="filters" aria-label="Filter products">
+          <button class="filter active" data-category="All">All finds <span>✳</span></button>
+          <button class="filter" data-category="Desk">Desk life</button>
+          <button class="filter" data-category="Lifestyle">Lifestyle</button>
+          <button class="filter" data-category="Accessories">Accessories</button>
+        </div>
+        <span class="result-count" id="result-count">06 FINDS</span>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-star">✳</span>
+      <p>“Collect moments.<br><em>And the little things</em> that make them.”</p>
+      <span class="quote-credit">— THE MOONRISE NOTEBOOK</span>
+    </section>
+
+    <section class="cart-section section-wrap" id="cart">
+      <div class="cart-heading"><div><p class="eyebrow dark-eyebrow">YOUR LITTLE COLLECTION</p><h2>Shopping <em>bag.</em></h2></div><span class="bag-count" id="bag-count">0 ITEMS</span></div>
+      <div class="cart-layout">
+        <div class="cart-table-wrap">
+          <table class="cart-table">
+            <thead><tr><th>ITEM</th><th>PRICE</th><th>QUANTITY</th><th>TOTAL</th><th></th></tr></thead>
+            <tbody id="cart-items"></tbody>
+          </table>
+          <div class="empty-cart" id="empty-cart"><span>✳</span><h3>Your bag is taking a little nap.</h3><p>Find something lovely to wake it up.</p><a href="#shop">Explore the finds ↗</a></div>
+        </div>
+        <aside class="summary-card">
+          <p class="eyebrow">THE DAMAGE (THE GOOD KIND)</p>
+          <h3>Order summary</h3>
+          <div class="summary-line"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+          <div class="summary-line"><span>Delivery</span><strong id="delivery">₹0</strong></div>
+          <div class="delivery-note" id="delivery-note">Free delivery on orders over ₹2,000.</div>
+          <div class="summary-total"><span>Total</span><strong id="grand-total">₹0</strong></div>
+          <button class="button button-dark checkout-btn" id="checkout-btn" disabled>Preview checkout <span>↗</span></button>
+          <p class="secure-note">✳ DEMO STORE · NO PAYMENT WILL BE TAKEN</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">✳</span> MOONRISE<span class="brand-dot">.</span></a><p>Made for the little moments.</p><span>© 2026 MOONRISE MARKET</span></footer>
+
+  <dialog id="checkout-dialog" class="checkout-dialog">
+    <form method="dialog"><button class="dialog-close" aria-label="Close">×</button></form>
+    <div class="dialog-icon">✳</div><p class="eyebrow dark-eyebrow">A LITTLE CHECKOUT PREVIEW</p>
+    <h2>Looking <em>lovely.</em></h2>
+    <p class="dialog-intro">Here's a preview of your Moonrise order. This is a demo, so no payment or order will be processed.</p>
+    <div id="dialog-items" class="dialog-items"></div>
+    <div class="dialog-total"><span>Demo total</span><strong id="dialog-total">₹0</strong></div>
+    <button class="button button-dark dialog-done" id="done-btn">Back to the good finds <span>↗</span></button>
+    <p class="secure-note">DEMONSTRATION ONLY · NO PAYMENT TAKEN</p>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
